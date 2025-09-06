@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <script src="https://unpkg.com/ionicons@4.5.10-0/dist/ionicons.js"></script>
+    <title>CARS PAGE</title>
+  </head>
+  <body class="carsBody">
+    <header class="navCarsPage">
+      <img src="../assets/logo-name.png" class="logo" />
+      <nav class="navigation">
+          <a href="../html/homePageLogin.html">HOME</a>
+          <a href="../html/carsPage.html">CARS</a>
+          <a href="../html/showroom.html">SHOWROOM</a>
+          <a href="../html/aboutUs.html">ABOUT US</a>
+          <a href="#"><span class="icon"><ion-icon name="person"></ion-icon></span></a>
+      </nav>
+      <div class="hamburger-menu">
+          <ion-icon name="menu-outline" style="color: #fff;"></ion-icon>
+      </div>
+    </header>
+
+    <div class="wrapper">
+      <div class="category-filter">
+        <div class="containerCars">
+          <div class="titleCars">
+            <h1>Choose Your Ride and Drive With Pride</h1>
+          </div>
+
+          <div class="filter-btns">
+            <button type="button" class="filter-btn" id="all">ALL</button>
+            <button type="button" class="filter-btn" id="new">NEW</button>
+            <button type="button" class="filter-btn" id="used">USED</button>
+          </div>
+
+          <div class="filter-items">
+            <div class="filter-item all new">
+              <div class="item-img">
+                <img
+                  src="../assets/mobil/backgrounds/merci/IMG_1925.JPG"
+                  alt="Item Image"
+                />
+                <span class="discount">20%</span>
+              </div>
+              <div class="item-info">
+                <p>Mercedes-Benz E200</p>
+                <div>
+                  <span class="old-price">Rp 3.370.291.363</span>
+                  <span class="new-price">Rp 3.035.937.737</span>
+                </div>
+                <a href="" class="add-btn">Add to Cart</a>
+              </div>
+            </div>
+
+            <div class="filter-item all new">
+              <div class="item-img">
+                <img
+                  src="../assets/mobil/backgrounds/bugatti/IMG_1938.JPG"
+                  alt="Item Image"
+                />
+                <span class="discount">20%</span>
+              </div>
+              <div class="item-info">
+                <p>Bugatti Chiron</p>
+                <div>
+                  <span class="old-price">Rp 4.880.097.626</span>
+                  <span class="new-price">Rp 4.177.987.247</span>
+                </div>
+                <a href="" class="add-btn">Add to Cart</a>
+              </div>
+            </div>
+
+            <div class="filter-item all used">
+              <div class="item-img">
+                <img
+                  src="../assets/mobil/backgrounds/bmw/IMG_1954.JPG"
+                  alt="Item Image"
+                />
+                <span class="discount">40%</span>
+              </div>
+              <div class="item-info">
+                <p>BMW M4</p>
+                <div>
+                  <span class="old-price">Rp 4.609.628.292</span>
+                  <span class="new-price">Rp 3.715.113.706</span>
+                </div>
+                <a href="" class="add-btn">Add to Cart</a>
+              </div>
+            </div>
+
+            <div class="filter-item all new">
+              <div class="item-img">
+                <img
+                  src="../assets/mobil/backgrounds/merci/IMG_1930.JPG"
+                  alt="Item Image"
+                />
+                <span class="discount">10%</span>
+              </div>
+              <div class="item-info">
+                <p>Mercedes-Benz C63 AMG</p>
+                <div>
+                  <span class="old-price">Rp 3.728.888.993</span>
+                  <span class="new-price">Rp 3.486.083.550</span>
+                </div>
+                <a href="" class="add-btn">Add to Cart</a>
+              </div>
+            </div>
+
+            <div class="filter-item all used">
+              <div class="item-img">
+                <img src="../assets/ferrari-sp48-unica.jpg" alt="Item Image" />
+                <span class="discount">20%</span>
+              </div>
+              <div class="item-info">
+                <p>Ferrari SP48 Unica</p>
+                <div>
+                  <span class="old-price">Rp 4.858.401.647</span>
+                  <span class="new-price">Rp 4.330.107.099</span>
+                </div>
+                <a href="" class="add-btn">Add to Cart</a>
+              </div>
+            </div>
+
+            <div class="filter-item all new">
+              <div class="item-img">
+                <img
+                  src="../assets/bentley-continental-gt-mulliner-blackline-specification-cropped.jpg"
+                  alt="Item Image"
+                />
+                <span class="discount">20%</span>
+              </div>
+              <div class="item-info">
+                <p>Bentley Continental GT Mulliner</p>
+                <div>
+                  <span class="old-price">Rp 4.948.198.918</span>
+                  <span class="new-price">Rp 4.248.726.522</span>
+                </div>
+                <a href="" class="add-btn">Add to Cart</a>
+              </div>
+            </div>
+
+            <div class="filter-item all used">
+              <div class="item-img">
+                <img
+                  src="../assets/mclaren-765lt-by-novitec.webp"
+                  alt="Item Image"
+                />
+                <span class="discount">10%</span>
+              </div>
+              <div class="item-info">
+                <p>McLaren 765LT</p>
+                <div>
+                  <span class="old-price">Rp 4.808.880.970</span>
+                  <span class="new-price">Rp 4.416.543.069</span>
+                </div>
+                <a href="" class="add-btn">Add to Cart</a>
+              </div>
+            </div>
+
+            <div class="filter-item all new">
+              <div class="item-img">
+                <img
+                  src="../assets/mobil/backgrounds/merci/IMG_1928.JPG"
+                  alt="Item Image"
+                />
+                <span class="discount">20%</span>
+              </div>
+              <div class="item-info">
+                <p>Mercedes-Benz AMG GT</p>
+                <div>
+                  <span class="old-price">Rp 3.723.482.839</span>
+                  <span class="new-price">Rp 3.427.746.398</span>
+                </div>
+                <a href="" class="add-btn">Add to Cart</a>
+              </div>
+            </div>
+
+            <div class="filter-item all used">
+              <div class="item-img">
+                <img
+                  src="../assets/mobil/backgrounds/bmw/IMG_1959.JPG"
+                  alt="Item Image"
+                />
+                <span class="discount">20%</span>
+              </div>
+              <div class="item-info">
+                <p>BMW M4-750</p>
+                <div>
+                  <span class="old-price">Rp 3.683.893.057</span>
+                  <span class="new-price">Rp 3.143.267.869</span>
+                </div>
+                <a href="" class="add-btn">Add to Cart</a>
+              </div>
+            </div>
+
+            <div class="filter-item all new">
+              <div class="item-img">
+                <img
+                  src="../assets/mobil/backgrounds/bugatti/IMG_1942.JPG"
+                  alt="Item Image"
+                />
+                <span class="discount">20%</span>
+              </div>
+              <div class="item-info">
+                <p>Bugatti Chiron</p>
+                <div>
+                  <span class="old-price">Rp 4.248.726.522</span>
+                  <span class="new-price">Rp 3.780.826.911</span>
+                </div>
+                <a href="" class="add-btn">Add to Cart</a>
+              </div>
+            </div>
+
+            <div class="filter-item all used">
+              <div class="item-img">
+                <img
+                  src="../assets/mobil/backgrounds/bmw/IMG_1951.JPG"
+                  alt="Item Image"
+                />
+                <span class="discount">20%</span>
+              </div>
+              <div class="item-info">
+                <p>BMW M3</p>
+                <div>
+                  <span class="old-price">Rp 4.983.233.083</span>
+                  <span class="new-price">Rp 4.416.543.069</span>
+                </div>
+                <a href="" class="add-btn">Add to Cart</a>
+              </div>
+            </div>
+
+            <div class="filter-item all new">
+              <div class="item-img">
+                <img
+                  src="../assets/2020-McLaren-720S-Spider-13.avif"
+                  alt="Item Image"
+                />
+                <span class="discount">20%</span>
+              </div>
+              <div class="item-info">
+                <p>McLaren 720s</p>
+                <div>
+                  <span class="old-price">Rp 4.888.864.813</span>
+                  <span class="new-price">Rp 4.528.281.851</span>
+                </div>
+                <a href="" class="add-btn">Add to Cart</a>
+              </div>
+            </div>
+
+            <div class="filter-item all used">
+              <div class="item-img">
+                <img
+                  src="../assets/ferrari_sf90_xx_stradale_2024_3d_model_c4d_max_obj_fbx_ma_lwo_3ds_3dm_stl_5134971.jpg"
+                  alt="Item Image"
+                />
+                <span class="discount">20%</span>
+              </div>
+              <div class="item-info">
+                <p>Ferrari SF90</p>
+                <div>
+                  <span class="old-price">Rp 4.416.543.069</span>
+                  <span class="new-price">Rp 3.025.107.166</span>
+                </div>
+                <a href="" class="add-btn">Add to Cart</a>
+              </div>
+            </div>
+
+            <div class="filter-item all new">
+                <div class="item-img">
+                  <img
+                    src="../assets/mobil/backgrounds/merci/IMG_1928.JPG"
+                    alt="Item Image"
+                  />
+                  <span class="discount">20%</span>
+                </div>
+                <div class="item-info">
+                  <p>Mercedes-Benz C300</p>
+                  <div>
+                    <span class="old-price">Rp 4,785,392,601</span>
+                    <span class="new-price">Rp 4,358,273,615</span>
+                  </div>
+                  <a href="" class="add-btn">Add to Cart</a>
+                </div>
+              </div>
+
+              <div class="filter-item all used">
+                <div class="item-img">
+                  <img
+                    src="../assets/mobil/backgrounds/merci/IMG_1925.JPG"
+                    alt="Item Image"
+                  />
+                  <span class="discount">40%</span>
+                </div>
+                <div class="item-info">
+                  <p>Mercedes-Benz M4</p>
+                  <div>
+                    <span class="old-price">Rp 3,567,182,934</span>
+                    <span class="new-price">Rp 3,154,827,493</span>
+                  </div>
+                  <a href="" class="add-btn">Add to Cart</a>
+                </div>
+              </div>
+
+              <div class="filter-item all new">
+                <div class="item-img">
+                  <img
+                    src="../assets/IMG_1935.JPG"
+                    alt="Item Image"
+                  />
+                  <span class="discount">20%</span>
+                </div>
+                <div class="item-info">
+                  <p>Mercedes-Benz L300</p>
+                  <div>
+                    <span class="old-price">Rp 3,842,719,485</span>
+                    <span class="new-price">Rp 3,567,182,934</span>
+                  </div>
+                  <a href="" class="add-btn">Add to Cart</a>
+                </div>
+              </div>
+
+              <div class="filter-item all used">
+                <div class="item-img">
+                  <img
+                    src="../assets/mobil/backgrounds/bmw/IMG_1958.JPG"
+                    alt="Item Image"
+                  />
+                  <span class="discount">20%</span>
+                </div>
+                <div class="item-info">
+                  <p>BMW M4</p>
+                  <div>
+                    <span class="old-price">Rp 4.416.543.069</span>
+                    <span class="new-price">Rp 3.025.107.166</span>
+                  </div>
+                  <a href="" class="add-btn">Add to Cart</a>
+                </div>
+              </div>
+
+              <div class="filter-item all new">
+                <div class="item-img">
+                  <img
+                    src="../assets/mobil/backgrounds/merci/IMG_1927.JPG"
+                    alt="Item Image"
+                  />
+                  <span class="discount">20%</span>
+                </div>
+                <div class="item-info">
+                  <p>Mercedes-Benz L300</p>
+                  <div>
+                    <span class="old-price">Rp 4.416.543.069</span>
+                    <span class="new-price">Rp 3.025.107.166</span>
+                  </div>
+                  <a href="" class="add-btn">Add to Cart</a>
+                </div>
+              </div>
+
+              <div class="filter-item all used">
+                <div class="item-img">
+                  <img
+                    src="../assets/mobil/backgrounds/bugatti/IMG_1942.JPG"
+                    alt="Item Image"
+                  />
+                  <span class="discount">20%</span>
+                </div>
+                <div class="item-info">
+                  <p>Bugatti Chiron</p>
+                  <div>
+                    <span class="old-price">Rp 4,786,523,401</span>
+                    <span class="new-price">Rp 4,276,594,123</span>
+                  </div>
+                  <a href="" class="add-btn">Add to Cart</a>
+                </div>
+              </div>
+
+              <div class="filter-item all new">
+                <div class="item-img">
+                  <img
+                    src="../assets/mobil/backgrounds/merci/IMG_1924.JPG"
+                    alt="Item Image"
+                  />
+                  <span class="discount">20%</span>
+                </div>
+                <div class="item-info">
+                  <p>Mercedes-Benz E300</p>
+                  <div>
+                    <span class="old-price">Rp 4.416.543.069</span>
+                    <span class="new-price">Rp 3.025.107.166</span>
+                  </div>
+                  <a href="" class="add-btn">Add to Cart</a>
+                </div>
+              </div>
+
+              <div class="filter-item all used">
+                <div class="item-img">
+                  <img
+                    src="../assets/ferrari_sf90_xx_stradale_2024_3d_model_c4d_max_obj_fbx_ma_lwo_3ds_3dm_stl_5134971.jpg"
+                    alt="Item Image"
+                  />
+                  <span class="discount">20%</span>
+                </div>
+                <div class="item-info">
+                  <p>Ferrari SF90</p>
+                  <div>
+                    <span class="old-price">Rp 4.416.543.069</span>
+                    <span class="new-price">Rp 3.025.107.166</span>
+                  </div>
+                  <a href="" class="add-btn">Add to Cart</a>
+                </div>
+              </div>
+
+              <div class="filter-item all new">
+                <div class="item-img">
+                  <img
+                    src="../assets/IMG_1944.JPG"
+                    alt="Item Image"
+                  />
+                  <span class="discount">20%</span>
+                </div>
+                <div class="item-info">
+                  <p>Bugatti Chiron</p>
+                  <div>
+                    <span class="old-price">Rp 4.416.543.069</span>
+                    <span class="new-price">Rp 3.025.107.166</span>
+                  </div>
+                  <a href="" class="add-btn">Add to Cart</a>
+                </div>
+              </div>
+
+              <div class="filter-item all used">
+                <div class="item-img">
+                  <img
+                    src="../assets/mobil/backgrounds/bmw/IMG_1952.AVIF"
+                    alt="Item Image"
+                  />
+                  <span class="discount">20%</span>
+                </div>
+                <div class="item-info">
+                  <p>BMW M4</p>
+                  <div>
+                    <span class="old-price">Rp 4.416.543.069</span>
+                    <span class="new-price">Rp 3.025.107.166</span>
+                  </div>
+                  <a href="" class="add-btn">Add to Cart</a>
+                </div>
+              </div>
+
+              <div class="filter-item all new">
+                <div class="item-img">
+                  <img
+                    src="../assets/mobil/backgrounds/bugatti/IMG_1941.JPG"
+                    alt="Item Image"
+                  />
+                  <span class="discount">20%</span>
+                </div>
+                <div class="item-info">
+                  <p>Bugatti Chiron
+                  </p>
+                  <div>
+                    <span class="old-price">Rp 4.416.543.069</span>
+                    <span class="new-price">Rp 3.025.107.166</span>
+                  </div>
+                  <a href="" class="add-btn">Add to Cart</a>
+                </div>
+              </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="cars-title-par">
+        <h1>DiamondCut Partnership</h1>
+    </div>
+    <section class="cars-container">
+        <div class="cars-slider-wrapper">
+            <div class="cars-slider">
+                <img src="../assets/mobil/audi-logo-removebg-preview (1).png" alt="" id="slidecar1">
+                <img src="../assets/mobil/bentley-logo-removebg-preview (1).png" alt="" id="slidecar2">
+                <img src="../assets/mobil/bmw-lobo-removebg-preview (1).png" alt="" id="slidecar3">
+                <img src="../assets/mobil/bugatti-logo-removebg-preview (1).png" alt="" id="slidecar4">
+                <img src="../assets/mobil/ferrari-logo-removebg-preview (1).png" alt="" id="slidecar5">
+                <img src="../assets/mobil/lambo-logo-removebg-preview (2).png" alt="" id="slidecar6">
+                <img src="../assets/mobil/mclaren-logo-removebg-preview (1).png" alt="" id="slidecar7">
+                <img src="../assets/mobil/merci-logo-removebg-preview (1).png" alt="" id="slidecar8">
+                <img src="../assets/mobil/porsche-logo-removebg-preview (2).png" alt="" id="slidecar8">
+            </div>
+            <div class="cars-slider-nav">
+                <a href="#slidecar1"></a>
+                <a href="#slidecar2"></a>
+                <a href="#slidecar3"></a>
+                <a href="#slidecar4"></a>
+                <a href="#slidecar5"></a>
+                <a href="#slidecar6"></a>
+                <a href="#slidecar7"></a>
+                <a href="#slidecar8"></a>
+                <a href="#slidecar9"></a>
+            </div>
+        </div>
+      </section>
+      <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 DiamondCut Motors</p>
+            <div class="socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+      </footer>
+      <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+      <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+      <script src="https://unpkg.com/ionicons@4.5.10-0/dist/ionicons.js"></script>
+    <script src="../js/cars-script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <title>LOGIN</title>
+  </head>
+
+  <body>
+    <div class="vid">
+      <video autoplay muted loop class="myvid">
+        <source src="../assets/mobil/backgrounds/video.mp4" type="video/mp4" />
+      </video>
+      <header>
+        <img src="../assets/logo-name.png" class="logo" />
+        <nav class="navigation">
+          <a href="../html/homePageLogin.html">HOME</a>
+          <a href="../html/aboutUs.html">ABOUT US</a>
+        </nav>
+        <div class="hamburger-menu">
+          <ion-icon name="menu-outline" style="color: #fff"></ion-icon>
+        </div>
+      </header>
+      <section class="home">
+        <div class="login-content">
+          <h2>LUXURY RIDES, EXCLUSIVE PRIDE!</h2>
+        </div>
+
+        <div class="wrapper-login">
+          <h2>Member Login</h2>
+          <form action="" id="login">
+            <div class="inputBox">
+              <span class="icon"><ion-icon name="person"></ion-icon></span>
+              <input type="text" id="username" required />
+              <label for="">Enter your username</label>
+            </div>
+            <div class="inputBox">
+              <span class="icon"><ion-icon name="mail"></ion-icon></span>
+              <input type="email" id="email" required />
+              <label for="">Enter your email</label>
+            </div>
+            <div class="inputBox">
+              <span class="icon"><ion-icon name="call"></ion-icon></span>
+              <input type="number" id="number" required />
+              <label for="">Enter your phone number</label>
+            </div>
+            <div class="inputBox">
+              <span class="icon"><ion-icon name="lock"></ion-icon></span>
+              <input type="password" id="pass" required />
+              <label for="">Enter your password</label>
+            </div>
+            <div class="inputBox">
+              <span class="icon"><ion-icon name="lock"></ion-icon></span>
+              <input type="password" id="passConfirm" required />
+              <label for="">Confirm password</label>
+            </div>
+            <div class="remember-forgot">
+              <label for=""
+                ><input type="checkbox" id="checklist" /> Terms and
+                Services</label
+              >
+              <!-- <a href="">Forgot password?</a> -->
+            </div>
+            <button type="submit" onclick="validateAll()" class="btn">
+              LOGIN
+            </button>
+            <!-- <div class="register-link">
+              <p>Not a Member?<a href=""> Sign up now</a></p>
+            </div> -->
+          </form>
+        </div>
+      </section>
+    </div>
+    <footer>
+      <div class="footer-content">
+        <p>&copy; 2024 DiamondCut Motors</p>
+        <div class="socials">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </footer>
+    <script src="../js/login-script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="https://unpkg.com/ionicons@4.5.10-0/dist/ionicons.js"></script>
+  </body>
+</html>
